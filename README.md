@@ -1,34 +1,42 @@
-# Educational Resource Library
+# 教育资源库
 
-This educational resource library is designed to store and organize a collection of educational videos. The goal is to provide easy access to educational content for users, enhancing learning opportunities.
+欢迎来到我们的教育视频资源库。在这里，您将找到丰富的教育视频，涵盖了各种主题，以帮助您拓宽知识面。
 
-## Directory Structure
+## 目录结构
 
 ```
-/educational_videos
-    ├── subject_category1
-    │   ├── video1.mp4
-    │   ├── video2.mp4
+/教育视频
+    ├── 数学
+    │   ├── 视频1.mp4
+    │   ├── 视频2.mp4
     │   └── README.md
-    ├── subject_category2
-    │   ├── video1.mp4
-    │   ├── video2.mp4
+    ├── 科学
+    │   ├── 视频1.mp4
+    │   ├── 视频2.mp4
     │   └── README.md
-    └── guidelines.md
+    ├── 人文
+    │   ├── 视频1.mp4
+    │   ├── 视频2.mp4
+    │   └── README.md
+    └── 提交指南.md
 ```
 
-- **educational_videos/**: The root directory containing all educational video content organized by subject categories.
-  
-- **subject_category1, subject_category2**: Directories for specific subjects/topics, each containing related educational videos.
-  
-- **README.md**: Each subject category directory should include a README file explaining the content and relevance of the videos in that category.
-  
-- **guidelines.md**: A file containing guidelines for video submissions, outlining requirements for video quality, length, and content appropriateness.
+- **教育视频/**: 存放所有教育视频内容的根目录，按学科分类组织。
 
-## Guidelines for Submissions
-- Videos must be high-quality and relevant to the subject matter.
-- Length of videos should generally not exceed 30 minutes unless prior approval is granted.
-- All videos should include appropriate educational credits if applicable.
+- **数学、科学、人文**: 具体学科目录，每个目录包含该学科相关的教育视频。
 
-## How to Contribute
-If you wish to contribute to the library by adding videos, please follow the submission guidelines outlined in `guidelines.md`. You can submit videos by creating a pull request and ensuring that the video files are structured correctly in the appropriate subject category.
+- **README.md**: 每个学科目录下应包含说明文件，解释该分类中视频的内容和相关性。
+
+- **提交指南.md**: 包含视频提交的指导方针，规定视频质量、长度和内容的适当性要求。
+
+## 提交指南
+
+- 视频必须是高质量的，且与主题相关。
+- 视频时长通常不应超过15分钟，特殊情况需获得事先批准。
+- 所有视频如有适用，应包含适当的教育署名。
+
+## 如何贡献
+
+如果您想要为资源库贡献视频，请遵循上述提交指南。您可以通过创建拉取请求来���交视频，并确保视频文件在相应的学科分类下正确组织。
+
+我们欢迎任何形式的贡献，感谢您的支持！
